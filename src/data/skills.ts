@@ -229,6 +229,14 @@ export const SKILLS: Skill[] = [
     relatedSlugs: ['content-creation', 'photography', 'graphic-design'],
   },
   {
+  id: 19,
+  name: "SAP",
+  category: "Technology",
+  description: "Learn SAP ERP, business processes, SAP modules and enterprise solutions.",
+  level: "Beginner to Advanced",
+  icon: "database"
+ },
+  {
     id: 'sk-photography',
     slug: 'photography',
     name: 'Photography',
