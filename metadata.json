@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap",
+  "description": "Peer-to-peer skill exchange platform where students share talents, match with complementary learners, and grow together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

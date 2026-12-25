@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillSwap — Learn Together. Grow Together.</title>
+    <meta
+      name="description"
+      content="SkillSwap is a peer-to-peer skill exchange platform where students teach what they know, learn what they want, and grow together without tuition barriers."
+    />
+    <meta property="og:title" content="SkillSwap — Learn Together. Grow Together." />
+    <meta
+      property="og:description"
+      content="Discover talented students, exchange knowledge, and build meaningful learning connections. Your skills have value—share them and learn something new."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23635BFF'/%3E%3Cpath d='M9 12h11l-3-3m6 11H12l3 3' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var allowed = { light: true, dark: true, emerald: true, lavender: true };
+          var saved = window.localStorage.getItem('skillswap_theme_v1');
+          var theme = saved && allowed[saved] ? saved : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--theme-bg)] text-[var(--theme-text)] antialiased selection:bg-[var(--theme-primary-soft)] selection:text-[var(--theme-heading)]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
