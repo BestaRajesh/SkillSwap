@@ -11,6 +11,7 @@ SkillSwap is a peer-to-peer skill exchange platform where students share what th
 - **Deterministic Reciprocal Skill Matching** (`src/utils/matching.ts`) that calculates exact skill overlap and compatibility percentages between what you can teach and what a partner wants to learn—no random numbers.
 - **Offer a Skill Form** validated with React Hook Form and Zod, duplicate submission prevention, loading feedback, confirmation screen, and LocalStorage persistence.
 - **Interactive Dashboard** featuring Overview, My Profile, My Skills, Learning Requests (accept/decline/complete), My Matches, Saved Skills, Learning Progress tracker, and Settings.
+- **Practice Sessions** with skill-based discovery, category/difficulty/date/availability filters, session creation, participant booking requests, a shared practice room, chat, resources, challenges, feedback, and locally persisted practice progress.
 - **Authentication UI** with Sign Up (password strength meter & visibility toggle), Login, Forgot Password, and Reset Password flows in clearly marked demo mode.
 - **Backend-Ready API Layer** (`src/services/api.ts`) designed to switch seamlessly from LocalStorage Demo Mode to a Node/Express + PostgreSQL or Supabase REST API via `VITE_API_BASE_URL`.
 
@@ -19,6 +20,8 @@ SkillSwap is a peer-to-peer skill exchange platform where students share what th
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, Framer Motion, React Router DOM, Lucide React
 - **Forms & Validation:** React Hook Form, Zod, `@hookform/resolvers`
 - **Persistence:** LocalStorage (Demo Mode) with REST API service abstraction
+
+Practice session records (sessions, bookings, participants, room activity, resources, challenges, and feedback) are stored together under a versioned LocalStorage key. The practice data service is isolated from the UI so it can be replaced with a remote repository when a backend is added.
 
 ## Getting Started
 

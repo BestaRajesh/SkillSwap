@@ -96,9 +96,9 @@ export const ProfileDetailModal: React.FC = () => {
 
         <div className="grid sm:grid-cols-2 gap-5 text-sm">
           <div>
-            <h3 className="font-display text-xs font-semibold text-[var(--theme-secondary)] mb-2">
+            <p className="font-display text-xs font-semibold text-[var(--theme-secondary)] mb-2">
               Skills they can teach
-            </h3>
+            </p>
             <ul className="space-y-1.5 text-[var(--theme-heading)] font-medium">
               {activeProfileModal.canTeach.map((s) => (
                 <li key={s}>{s}</li>
@@ -106,9 +106,9 @@ export const ProfileDetailModal: React.FC = () => {
             </ul>
           </div>
           <div>
-            <h3 className="font-display text-xs font-semibold text-[var(--theme-secondary)] mb-2">
+            <p className="font-display text-xs font-semibold text-[var(--theme-secondary)] mb-2">
               Skills they want to learn
-            </h3>
+            </p>
             <ul className="space-y-1.5 text-[var(--theme-heading)] font-medium">
               {activeProfileModal.wantsToLearn.map((s) => (
                 <li key={s}>{s}</li>

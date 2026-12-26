@@ -181,9 +181,9 @@ export const OfferSkill: React.FC = () => {
 
             {offers.length > 0 && (
               <div className="pt-2">
-                <h2 className="font-display text-xs font-semibold text-[var(--theme-secondary)] mb-2.5">
+                <p className="font-display text-xs font-semibold text-[var(--theme-secondary)] mb-2.5">
                   Your saved offers ({offers.length})
-                </h2>
+                </p>
                 <ul className="space-y-2">
                   {offers.slice(0, 4).map((item) => (
                     <li

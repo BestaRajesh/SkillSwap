@@ -58,7 +58,7 @@ export const Navbar: React.FC = () => {
         </Link>
 
         {/* Zone 2: Navigation Links */}
-        <nav className="hidden lg:flex items-center gap-7" aria-label="Primary navigation">
+        <nav className="hidden xl:flex items-center gap-5" aria-label="Primary navigation">
           <NavLink to="/" end className={navLinkClass}>
             Home
           </NavLink>
@@ -75,13 +75,16 @@ export const Navbar: React.FC = () => {
           <NavLink to="/community" className={navLinkClass}>
             Community
           </NavLink>
+          <NavLink to="/practice-sessions" className={navLinkClass}>
+            Practice Sessions
+          </NavLink>
           <NavLink to="/about" className={navLinkClass}>
             About Us
           </NavLink>
         </nav>
 
         {/* Zone 3: Theme Switcher + Right Actions */}
-        <div className="hidden lg:flex items-center gap-2.5 shrink-0">
+        <div className="hidden xl:flex items-center gap-2.5 shrink-0">
           <ThemeSwitcher variant="dropdown" />
 
           {user.isDemoAuthenticated ? (
@@ -130,7 +133,7 @@ export const Navbar: React.FC = () => {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          className="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-[var(--theme-heading)] hover:bg-[var(--theme-surface-muted)] transition-colors shrink-0"
+          className="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-[var(--theme-heading)] hover:bg-[var(--theme-surface-muted)] transition-colors shrink-0"
         >
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
@@ -144,7 +147,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:hidden overflow-hidden bg-[var(--theme-surface)] border-b border-[var(--theme-border)]"
+            className="xl:hidden overflow-hidden bg-[var(--theme-surface)] border-b border-[var(--theme-border)]"
           >
             <nav className="px-4 py-4 space-y-1" aria-label="Mobile navigation">
               <NavLink
@@ -172,6 +175,12 @@ export const Navbar: React.FC = () => {
                 className="block px-3 py-2.5 rounded-lg text-sm font-medium text-[var(--theme-text)] hover:bg-[var(--theme-surface-subtle)]"
               >
                 Community
+              </NavLink>
+              <NavLink
+                to="/practice-sessions"
+                className="block px-3 py-2.5 rounded-lg text-sm font-medium text-[var(--theme-text)] hover:bg-[var(--theme-surface-subtle)]"
+              >
+                Practice Sessions
               </NavLink>
               <NavLink
                 to="/about"

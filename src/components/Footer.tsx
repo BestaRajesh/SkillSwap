@@ -5,7 +5,7 @@ import { BrandLogo } from './BrandLogo';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-[var(--theme-footer-bg)] text-[var(--theme-footer-text)] mt-auto transition-colors duration-200">
+    <footer className="site-footer bg-[var(--theme-footer-bg)] text-[var(--theme-footer-text)] mt-auto transition-colors duration-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
         <div className="grid grid-cols-2 md:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand Column */}
@@ -38,6 +38,11 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to="/offer-skill" className="hover:text-white transition-colors">
                   Offer a Skill
+                </Link>
+              </li>
+              <li>
+                <Link to="/practice-sessions" className="hover:text-white transition-colors">
+                  Practice Sessions
                 </Link>
               </li>
               <li>

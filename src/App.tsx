@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { MotionConfig } from 'framer-motion';
 import { AppProvider } from './context/AppContext';
+import { PracticeProvider } from './context/PracticeContext';
 import { ThemeProvider } from './context/ThemeContext';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
@@ -21,6 +22,9 @@ import { Signup } from './pages/Signup';
 import { ForgotPassword } from './pages/ForgotPassword';
 import { ResetPassword } from './pages/ResetPassword';
 import { Resources } from './pages/Resources';
+import { PracticeSessions } from './pages/PracticeSessions';
+import { PracticeSessionDetails } from './pages/PracticeSessionDetails';
+import { PracticeRoom } from './pages/PracticeRoom';
 
 const AppShell: React.FC = () => {
   const location = useLocation();
@@ -40,6 +44,9 @@ const AppShell: React.FC = () => {
           <Route path="/community" element={<Community />} />
           <Route path="/about" element={<About />} />
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/practice-sessions" element={<PracticeSessions />} />
+          <Route path="/practice-sessions/:sessionId" element={<PracticeSessionDetails />} />
+          <Route path="/practice-sessions/:sessionId/room" element={<PracticeRoom />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/forgot-password" element={<ForgotPassword />} />
@@ -61,9 +68,11 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <ThemeProvider>
         <AppProvider>
-          <BrowserRouter>
-            <AppShell />
-          </BrowserRouter>
+          <PracticeProvider>
+            <BrowserRouter>
+              <AppShell />
+            </BrowserRouter>
+          </PracticeProvider>
         </AppProvider>
       </ThemeProvider>
     </MotionConfig>
